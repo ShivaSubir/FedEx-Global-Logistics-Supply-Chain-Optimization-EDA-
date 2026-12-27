@@ -1,1 +1,7 @@
-# FedEx-Global-Logistics-Supply-Chain-Optimization-EDA-
+FedEx Global Logistics Supply Chain Optimization EDA
+
+Overview & Dataset: 10,324 global medical supply chain records across 33 features.
+
+Key Findings: 88.5% on-time/early delivery rate, Ocean (+5.9 days) vs. Air/Truck performance, landlocked bottlenecks (Burundi 38.8%, DRC 24.9%), RDC (17.2% delay) vs. FCA/CIP (<1% delay), and Line Item Value vs. Insurance (r = 0.96).
+
+Tech Stack: Python, Pandas, NumPy, Matplotlib, Seaborn.
