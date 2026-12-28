@@ -7,4 +7,4 @@ Key Findings: 88.5% on-time/early delivery rate, Ocean (+5.9 days) vs. Air/Truck
 Tech Stack: Python, Pandas, NumPy, Matplotlib, Seaborn.
 
 PPT with video link: 
-https://docs.google.com/presentation/d/12np9HF7fgbvsCLvTOSGHHm-go7g6pieW/edit?usp=drive_link&ouid=102383651195835198211&rtpof=true&sd=true
+[https://docs.google.com/presentation/d/12np9HF7fgbvsCLvTOSGHHm-go7g6pieW/edit?usp=drive_link&ouid=102383651195835198211&rtpof=true&sd=true](https://drive.google.com/file/d/1FDW5STmF_hJmzg3BcEzImP7n13s71T0v/view?usp=drive_link)
